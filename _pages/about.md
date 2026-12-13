@@ -64,7 +64,7 @@ a {
 
 <p style="text-align: justify;"><font size=3><b>Mountaineering:</b> Starting from May 2026, I have become fascinated by high-altitude snow mountain climbing. I successfully summited <a href="https://en.wikipedia.org/wiki/Mount_Siguniang">Mt. Siguniang</a> (Dafeng, 5025m) on June 29, and <a href="https://baike.baidu.com/item/%E5%B2%97%E4%BB%80%E5%8D%A1%E9%9B%AA%E5%B3%B0/9922642">Mt. Gangshika</a> (Peak 3, 5005m) shortly after on August 15. Currently, I am learning ice climbing and glacier travel techniques to prepare myself for higher altitudes.</font></p>
 
-<p style="text-align: justify;"><font size=3><b>Alpine Skiing:</b> Winter sports are another major passion of mine. I have been skiing across various regions, leaving my tracks in <a href="https://en.wikipedia.org/wiki/Chongli_District">Chongli</a> (Spring 2023), <a href="https://en.wikipedia.org/wiki/Koktokay">Koktokay</a> (Winter 2023), and <a href="https://www.patspeak.com/">Pats Peak in New Hampshire</a> (Winter 2024).</font></p>
+<p style="text-align: justify;"><font size=3><b>Alpine Skiing:</b> Winter sports are another major passion of mine. I have been skiing across various regions, leaving my tracks in <a href="https://en.wikipedia.org/wiki/Chongli_District">Chongli</a> (Spring 2023), <a href="https://en.wikipedia.org/wiki/Koktokay">Koktokay</a> (Winter 2023, Winter 2026), and <a href="https://www.patspeak.com/">Pats Peak</a> (Winter 2024) in New Hampshire.</font></p>
 
 <p><center>
   <br>
