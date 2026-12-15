@@ -34,10 +34,6 @@ a {
 
 <p style="text-align: justify;"><font size=3>I develop intelligent mobile systems, with applications in industrial automation and smart healthcare. Communication and computation form the foundation of these systems. My recent work addresses two key challenges: 1) <b>cost-effective generative AI for resource-constrained edge devices</b>, and 2) <b>reliable, low-latency communication for real-time mobile applications</b>. My toolkit for building such systems includes efficient LLM serving, task-oriented communication, signal processing, network optimization, and robotics.</font></p>
 
-<p style="text-align: justify;"><font size=3><b style="color: #ff0000;">*Recent Itinerary:*</b> I am currently visiting <a href="https://ucsd.edu/">UC San Diego</a> (UCSD). I am always open to research discussions and ideas. If you are around, feel free to reach out for a coffee chat!</font></p>
-
-<p style="text-align: justify;"><font size=3><b style="color: #ff0000;">*Openings!*</b> Our team at <a href="https://ece.hku.hk/">HKU-ECE</a> has multiple openings for postdocs, research assistants, and visiting students in the following directions: 1) AI-powered wireless networking, 2) cost-effective LLM serving at the edge, 3) generative semantic communication, and 4) SDR-driven URLLC systems. Interested candidates are encouraged to drop an <a href="mailto:duyuyang01@gmail.com">email</a> to me with CVs. Prospective PhD/MPhil students interested in 2027 Fall admission are also welcome to get in touch, and further details will be announced in due course.</font></p>
-
 <h2 id="news-heading">News</h2>
 <div class="news-window" role="region" aria-labelledby="news-heading" tabindex="0">
   <ul>
