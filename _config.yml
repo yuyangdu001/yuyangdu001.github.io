@@ -24,7 +24,7 @@ author:
   avatar           : "avatar.jpg"
   name             : "Yuyang Du"
   pronouns         : # example: "he/his"  
-  bio              : "<font size=3>RAP, ECE Dept., HKU</font>" #<center>
+  bio              : "<font size=3>Research Asst. Prof., <br> ECE Dept., HKU</font>" #<center>
   location         : "Hong Kong SAR, China"
   employer         : #CUHK
   uri              : #https://www.cuhk.edu.hk/english/index.html
