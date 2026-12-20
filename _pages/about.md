@@ -39,6 +39,7 @@ a {
 <h2 id="news-heading">News</h2>
 <div class="news-window" role="region" aria-labelledby="news-heading" tabindex="0">
   <ul>
+    <li><font size=3><b>2026-12</b>: <a href="https://openreview.net/forum?id=R7AhHNiLsq">AutoChem</a> is accepted by <b>ICLR'27</b>.</font></li>             
     <li><font size=3><b>2026-10</b>: <a href="https://ieeexplore.ieee.org/abstract/document/11720365">LLMind 2.0</a> is accepted by <b>IEEE IoTJ</b>.</font></li>
     <li><font size=3><b>2026-09</b>: <a href="https://arxiv.org/abs/2501.13952">LibraAlign</a>, a DPO framework for scientific question answering, is accepted by <b>Nature Communications</b>.</font></li>
     <li><font size=3><b>2026-05</b>: Two demo papers (<a href="https://arxiv.org/abs/2604.01092">LightGuard</a>, <a href="https://arxiv.org/abs/2604.08419">Real-Time CL-SEC</a>) are accepted by <b>Mobisys'26</b>.</font></li>
